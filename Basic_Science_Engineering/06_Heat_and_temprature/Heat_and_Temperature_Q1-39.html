@@ -1,0 +1,821 @@
+const data = [
+  {
+    q_hi: "Q1. 77 °F किसके बराबर है?",
+    q_en: "Q1. 77 °F is equal to which of the following?",
+    tag: "RRB ALP CBT-2 23/01/2019",
+    type_tag: "Type I (Temperature Scale Conversion)",
+    o_hi: [
+      "(a) 10 °C",
+      "(b) 15 °C",
+      "(c) 20 °C",
+      "(d) 25 °C"
+    ],
+    o_en: [
+      "(a) 10 °C",
+      "(b) 15 °C",
+      "(c) 20 °C",
+      "(d) 25 °C"
+    ],
+    a: 3,
+    e_hi: "C/5 = (77 − 32)/9 = 45/9 = 5 → C = 25",
+    e_en: "C/5 = (77 − 32)/9 = 45/9 = 5 → C = 25"
+  },
+  {
+    q_hi: "Q2. _________ °सेल्सियस = 167 फारेनहाइट",
+    q_en: "Q2. _________ °Celsius = 167 Fahrenheit",
+    tag: "RRB ALP CBT-2 21/01/2019",
+    type_tag: "Type I (Temperature Scale Conversion)",
+    o_hi: [
+      "(a) 75",
+      "(b) 103",
+      "(c) 348",
+      "(d) 198"
+    ],
+    o_en: [
+      "(a) 75",
+      "(b) 103",
+      "(c) 348",
+      "(d) 198"
+    ],
+    a: 0,
+    e_hi: "(167 °F − 32) × 5/9 = 75 °C",
+    e_en: "(167 °F − 32) × 5/9 = 75 °C"
+  },
+  {
+    q_hi: "Q3. 300 ग्राम द्रव्यमान के धातु के एक खंड की विशिष्ट ऊष्मा ज्ञात कीजिए। जिसका तापमान 12 kJ ऊष्मा अवशोषित करने पर 50 डिग्री बढ़ जाता है?",
+    q_en: "Q3. Find the specific heat of a block of metal of mass 300 grams whose temperature rises by 50 degrees on absorbing 12 kJ of heat.",
+    tag: "RRB ALP CBT-2 23/01/2019",
+    type_tag: "Type II (Specific Heat)",
+    o_hi: [
+      "(a) 25 J g⁻¹K⁻¹",
+      "(b) 0.5 J g⁻¹K⁻¹",
+      "(c) 2.5 J g⁻¹K⁻¹",
+      "(d) 0.8 J g⁻¹K⁻¹"
+    ],
+    o_en: [
+      "(a) 25 J g⁻¹K⁻¹",
+      "(b) 0.5 J g⁻¹K⁻¹",
+      "(c) 2.5 J g⁻¹K⁻¹",
+      "(d) 0.8 J g⁻¹K⁻¹"
+    ],
+    a: 3,
+    e_hi: "s = Q/(m ΔT) = 12000 J / (300 g × 50 K) = 0.8 J g⁻¹K⁻¹",
+    e_en: "s = Q/(m ΔT) = 12000 J / (300 g × 50 K) = 0.8 J g⁻¹K⁻¹"
+  },
+  {
+    q_hi: "Q4. एल्युमीनियम के 100 ग्राम ब्लॉक (900 J kg⁻¹ K⁻¹ विशिष्ट ऊष्मा) में कितनी ऊष्मा स्थानांतरित की जानी चाहिए ताकि उसका तापमान 10°C बढ़ जाए?",
+    q_en: "Q4. How much heat must be transferred to a 100 gram block of aluminium (specific heat 900 J kg⁻¹ K⁻¹) so that its temperature rises by 10°C?",
+    tag: "RRB ALP CBT-2 23/01/2019",
+    type_tag: "Type II (Specific Heat)",
+    o_hi: [
+      "(a) 9 J",
+      "(b) 90 J",
+      "(c) 900 J",
+      "(d) 9000 J"
+    ],
+    o_en: [
+      "(a) 9 J",
+      "(b) 90 J",
+      "(c) 900 J",
+      "(d) 9000 J"
+    ],
+    a: 2,
+    e_hi: "m = 0.1 kg, ΔT = 10 °C या 10 K; Q = 0.1 × 900 × 10 = 900 J",
+    e_en: "m = 0.1 kg, ΔT = 10 °C or 10 K; Q = 0.1 × 900 × 10 = 900 J"
+  },
+  {
+    q_hi: "Q5. तांबे के कैलोरीमीटर का द्रव्यमान (g में) ज्ञात करें यदि इसका तापमान 45° बढ़ जाता है जब यह 3.6 kJ ऊष्मा को अवशोषित करता है। तांबे की विशिष्ट ऊष्मा 0.4 J g⁻¹K⁻¹ है।",
+    q_en: "Q5. Find the mass (in g) of a copper calorimeter if its temperature rises by 45° when it absorbs 3.6 kJ of heat. The specific heat of copper is 0.4 J g⁻¹K⁻¹.",
+    tag: "RRB ALP CBT-2 21/01/2019",
+    type_tag: "Type II (Specific Heat)",
+    o_hi: [
+      "(a) 200",
+      "(b) 648",
+      "(c) 405",
+      "(d) 500"
+    ],
+    o_en: [
+      "(a) 200",
+      "(b) 648",
+      "(c) 405",
+      "(d) 500"
+    ],
+    a: 0,
+    e_hi: "Q = 3600 J; m = Q/(s ΔT) = 3600/(0.4 × 45) = 200 g",
+    e_en: "Q = 3600 J; m = Q/(s ΔT) = 3600/(0.4 × 45) = 200 g"
+  },
+  {
+    q_hi: "Q6. निम्न में से उच्चतम विशिष्ट ऊष्मा वाले पदार्थ को पहचानिए।",
+    q_en: "Q6. Identify the substance with the highest specific heat among the following.",
+    tag: "RRB ALP CBT-2 22/01/2019",
+    type_tag: "Type II (Specific Heat)",
+    o_hi: [
+      "(a) मिट्टी तेल",
+      "(b) एल्युमिनियम",
+      "(c) आइस",
+      "(d) पानी"
+    ],
+    o_en: [
+      "(a) Kerosene",
+      "(b) Aluminium",
+      "(c) Ice",
+      "(d) Water"
+    ],
+    a: 3,
+    e_hi: "लगभग मान (J/kg·°C): मिट्टी का तेल 2100, एल्युमिनियम 900, बर्फ 2100, पानी 4200",
+    e_en: "Approximate values (J/kg·°C): kerosene 2100, aluminium 900, ice 2100, water 4200"
+  },
+  {
+    q_hi: "Q7. एक लोहे की गेंद को अपना तापमान 20 K तक बढ़ाने के लिए 5000 J ऊष्मा ऊर्जा की आवश्यकता होती है। लोहे की गेंद की ऊष्मीय धारिता की गणना करें",
+    q_en: "Q7. An iron ball requires 5000 J of heat energy to raise its temperature by 20 K. Calculate the heat capacity of the iron ball.",
+    tag: "",
+    type_tag: "Type III (Heat Capacity)",
+    o_hi: [
+      "(a) 100000 J K⁻¹",
+      "(b) 250 J K⁻¹",
+      "(c) 0.004 J K⁻¹",
+      "(d) 500 J K⁻¹"
+    ],
+    o_en: [
+      "(a) 100000 J K⁻¹",
+      "(b) 250 J K⁻¹",
+      "(c) 0.004 J K⁻¹",
+      "(d) 500 J K⁻¹"
+    ],
+    a: 1,
+    e_hi: "20 K के लिए 5000 J, इसलिए 1 K के लिए 5000/20 = 250 J/K",
+    e_en: "5000 J for 20 K, so for 1 K: 5000/20 = 250 J/K"
+  },
+  {
+    q_hi: "Q8. 180 ग्राम द्रव्यमान के एक बर्तन की ऊष्मा धारिता ज्ञात कीजिए। यदि 2400 J ऊष्मा प्राप्त करने पर इसका तापमान 50 डिग्री बढ़ जाता है।",
+    q_en: "Q8. Find the heat capacity of a vessel of mass 180 grams, if its temperature rises by 50 degrees on receiving 2400 J of heat.",
+    tag: "RRB ALP CBT-2 23/01/2019",
+    type_tag: "Type III (Heat Capacity)",
+    o_hi: [
+      "(a) 48 J K⁻¹",
+      "(b) 13.33 J kg⁻¹ K⁻¹",
+      "(c) 36 J K⁻¹",
+      "(d) 16.67 J kg⁻¹ K⁻¹"
+    ],
+    o_en: [
+      "(a) 48 J K⁻¹",
+      "(b) 13.33 J kg⁻¹ K⁻¹",
+      "(c) 36 J K⁻¹",
+      "(d) 16.67 J kg⁻¹ K⁻¹"
+    ],
+    a: 0,
+    e_hi: "2400/50 = 48 J/K",
+    e_en: "2400/50 = 48 J/K"
+  },
+  {
+    q_hi: "Q9. सीसे की विशिष्ट ऊष्मा 125 J kg⁻¹ K⁻¹ है। यदि 5kJ ऊष्मा अवशोषित करने पर 250 ग्राम सीसे के ब्लॉक का तापमान 10°C बढ़ जाता है, तो इसकी ऊष्मा धारिता ज्ञात कीजिए।",
+    q_en: "Q9. The specific heat of lead is 125 J kg⁻¹ K⁻¹. If the temperature of a 250 gram lead block rises by 10°C on absorbing 5kJ of heat, find its heat capacity.",
+    tag: "RRB ALP CBT-2 23/01/2019",
+    type_tag: "Type III (Heat Capacity)",
+    o_hi: [
+      "(a) 250 J kg⁻¹ K⁻¹",
+      "(b) 500 J kg⁻¹",
+      "(c) 500 J K⁻¹",
+      "(d) 325 J kg⁻¹ K⁻¹"
+    ],
+    o_en: [
+      "(a) 250 J kg⁻¹ K⁻¹",
+      "(b) 500 J kg⁻¹",
+      "(c) 500 J K⁻¹",
+      "(d) 325 J kg⁻¹ K⁻¹"
+    ],
+    a: 2,
+    e_hi: "ऊष्मा धारिता = Q/ΔT = 5000 J / 10 K = 500 J/K",
+    e_en: "Heat capacity = Q/ΔT = 5000 J / 10 K = 500 J/K"
+  },
+  {
+    q_hi: "Q10. 200 ग्राम द्रव्यमान के एक पैन की ऊष्मीय धारिता ज्ञात कीजिए, यदि 2000 J ऊष्मा प्राप्त करने पर इसका तापमान 8°C बढ़ जाता है।",
+    q_en: "Q10. Find the heat capacity of a pan of mass 200 grams, if its temperature rises by 8°C on receiving 2000 J of heat.",
+    tag: "RRB ALP CBT-2 21/01/2019",
+    type_tag: "Type III (Heat Capacity)",
+    o_hi: [
+      "(a) 250 J K⁻¹",
+      "(b) 50 J kg⁻¹ K⁻¹",
+      "(c) 5 J K⁻¹",
+      "(d) 1.25 J kg⁻¹ K⁻¹"
+    ],
+    o_en: [
+      "(a) 250 J K⁻¹",
+      "(b) 50 J kg⁻¹ K⁻¹",
+      "(c) 5 J K⁻¹",
+      "(d) 1.25 J kg⁻¹ K⁻¹"
+    ],
+    a: 0,
+    e_hi: "H.C. = Q/ΔT = 2000 J / 8 K = 250 J/K",
+    e_en: "H.C. = Q/ΔT = 2000 J / 8 K = 250 J/K"
+  },
+  {
+    q_hi: "Q11. 2.5 किग्रा द्रव्यमान के स्टील के बर्तन की ऊष्मीय धारिता ज्ञात कीजिए यदि इसका तापमान 10 डिग्री बढ़ जाता है। स्टील की विशिष्ट ऊष्मीय धारिता 500 J kg⁻¹ K⁻¹ है।",
+    q_en: "Q11. Find the heat capacity of a steel vessel of mass 2.5 kg if its temperature rises by 10 degrees. The specific heat capacity of steel is 500 J kg⁻¹ K⁻¹.",
+    tag: "RRB ALP CBT-2 21/01/2019",
+    type_tag: "Type III (Heat Capacity)",
+    o_hi: [
+      "(a) 1250 J K⁻¹",
+      "(b) 200 J K⁻¹ K⁻¹",
+      "(c) 125 J K⁻¹",
+      "(d) 20 J K⁻¹ K⁻¹"
+    ],
+    o_en: [
+      "(a) 1250 J K⁻¹",
+      "(b) 200 J K⁻¹ K⁻¹",
+      "(c) 125 J K⁻¹",
+      "(d) 20 J K⁻¹ K⁻¹"
+    ],
+    a: 0,
+    e_hi: "Q/ΔT = m × s = 2.5 kg × 500 J/(kg·K) = 1250 J/K",
+    e_en: "Q/ΔT = m × s = 2.5 kg × 500 J/(kg·K) = 1250 J/K"
+  },
+  {
+    q_hi: "Q12. 0°C पर 5 किलो बर्फ पिघलने के लिए कितनी ऊष्मा ऊर्जा की आवश्यकता होती है? (बर्फ की गुप्त ऊष्मा = 336 J g⁻¹)",
+    q_en: "Q12. How much heat energy is required to melt 5 kg of ice at 0°C? (Latent heat of ice = 336 J g⁻¹)",
+    tag: "",
+    type_tag: "Type IV (Latent Heat)",
+    o_hi: [
+      "(a) 336 kJ",
+      "(b) 67.2 kJ",
+      "(c) 1680 kJ",
+      "(d) 1680 J"
+    ],
+    o_en: [
+      "(a) 336 kJ",
+      "(b) 67.2 kJ",
+      "(c) 1680 kJ",
+      "(d) 1680 J"
+    ],
+    a: 2,
+    e_hi: "1 kg के लिए 336 kJ; Q = m × L = 5 × 336 = 1680 kJ",
+    e_en: "336 kJ for 1 kg; Q = m × L = 5 × 336 = 1680 kJ"
+  },
+  {
+    q_hi: "Q13. बर्फ के एक 500 ग्राम टुकड़े को -10°C पर तब तक गर्म किया जाता है जब तक कि यह 20°C के पानी में न बदल जाए। निम्नलिखित डेटा दिया गया:<br>बर्फ की विशिष्ट ऊष्मा: 2.1 kJ/kg°C<br>बर्फ के संलयन की गुप्त ऊष्मा: 334 kJ/kg<br>पानी की विशिष्ट ऊष्मा: 4.18 kJ/kg°C<br>इस प्रक्रिया के लिए आवश्यक कुल ऊष्मा की गणना करें।",
+    q_en: "Q13. A 500 gram piece of ice at -10°C is heated until it turns into water at 20°C. The following data is given:<br>Specific heat of ice: 2.1 kJ/kg°C<br>Latent heat of fusion of ice: 334 kJ/kg<br>Specific heat of water: 4.18 kJ/kg°C<br>Calculate the total heat required for this process.",
+    tag: "",
+    type_tag: "Type V (Sensible and Latent Heat)",
+    o_hi: [
+      "(a) 219.3 kJ",
+      "(b) 208.8 kJ",
+      "(c) 177.5 kJ",
+      "(d) 52.3 kJ"
+    ],
+    o_en: [
+      "(a) 219.3 kJ",
+      "(b) 208.8 kJ",
+      "(c) 177.5 kJ",
+      "(d) 52.3 kJ"
+    ],
+    a: 0,
+    e_hi: "−10 °C बर्फ → 0 °C बर्फ: m s ΔT = ½ × 2.1 × 10 = 10.5 kJ<br>0 °C बर्फ → 0 °C पानी: m L = ½ × 334 = 167 kJ<br>0 °C पानी → 20 °C पानी: m s ΔT = ½ × 4.18 × 20 = 41.8 kJ<br>कुल = 10.5 + 167 + 41.8 = 219.3 kJ",
+    e_en: "−10 °C ice → 0 °C ice: m s ΔT = ½ × 2.1 × 10 = 10.5 kJ<br>0 °C ice → 0 °C water: m L = ½ × 334 = 167 kJ<br>0 °C water → 20 °C water: m s ΔT = ½ × 4.18 × 20 = 41.8 kJ<br>Total = 10.5 + 167 + 41.8 = 219.3 kJ"
+  },
+  {
+    q_hi: "Q14. 1.5 किलोग्राम पानी के नमूने को 40°C से 120°C तक गर्म किया जाता है, और इसे 120°C पर भाप में परिवर्तित किया जाता है।<br>पानी की विशिष्ट ऊष्मा धारिता: 4,200 J/kg°C<br>पानी के वाष्पीकरण की गुप्त ऊष्मा: 2,260,000 J/kg<br>भाप की विशिष्ट ऊष्मा धारिता: 2,000 J/kg°C<br>इस प्रक्रिया के लिए आवश्यक कुल ऊष्मा की गणना करें।",
+    q_en: "Q14. A 1.5 kilogram sample of water is heated from 40°C to 120°C, and is converted into steam at 120°C.<br>Specific heat capacity of water: 4,200 J/kg°C<br>Latent heat of vaporisation of water: 2,260,000 J/kg<br>Specific heat capacity of steam: 2,000 J/kg°C<br>Calculate the total heat required for this process.",
+    tag: "",
+    type_tag: "Type V (Sensible and Latent Heat)",
+    o_hi: [
+      "(a) 3768 kJ",
+      "(b) 3450 kJ",
+      "(c) 438 kJ",
+      "(d) 3828 kJ"
+    ],
+    o_en: [
+      "(a) 3768 kJ",
+      "(b) 3450 kJ",
+      "(c) 438 kJ",
+      "(d) 3828 kJ"
+    ],
+    a: 3,
+    e_hi: "40 °C → 100 °C पानी: 1.5 × 4200 × 60 = 378000 J = 378 kJ<br>100 °C पानी → 100 °C भाप: 1.5 × 2260 = 3390 kJ<br>100 °C → 120 °C भाप: 1.5 × 2 × 20 = 60 kJ<br>कुल = 378 + 3390 + 60 = 3828 kJ",
+    e_en: "40 °C → 100 °C water: 1.5 × 4200 × 60 = 378000 J = 378 kJ<br>100 °C water → 100 °C steam: 1.5 × 2260 = 3390 kJ<br>100 °C → 120 °C steam: 1.5 × 2 × 20 = 60 kJ<br>Total = 378 + 3390 + 60 = 3828 kJ"
+  },
+  {
+    q_hi: "Q15. पानी के दो नमूने मिश्रित किये गये हैं: 80°C पर 2 किलो गर्म पानी और 20°C पर 3 किलो ठंडा पानी। मान लें कि आसपास कोई ऊष्मा नष्ट नहीं हुई है और पानी की विशिष्ट ऊष्मीय क्षमता 4,200 J/kg°C है। मिश्रण का अंतिम तापमान क्या है?",
+    q_en: "Q15. Two samples of water are mixed: 2 kg of hot water at 80°C and 3 kg of cold water at 20°C. Assume that no heat is lost to the surroundings and the specific heat capacity of water is 4,200 J/kg°C. What is the final temperature of the mixture?",
+    tag: "",
+    type_tag: "Type VI (Mixing of Liquids)",
+    o_hi: [
+      "(a) 50 °C",
+      "(b) 44 °C",
+      "(c) 56 °C",
+      "(d) 40 °C"
+    ],
+    o_en: [
+      "(a) 50 °C",
+      "(b) 44 °C",
+      "(c) 56 °C",
+      "(d) 40 °C"
+    ],
+    a: 1,
+    e_hi: "Tf = (2×80 + 3×20)/(2+3) = (160+60)/5 = 220/5 = 44 °C<br>जाँच: 2 × s × (80 − Tf) = 3 × s × (Tf − 20) → 160 − 2Tf = 3Tf − 60 → 220 = 5Tf",
+    e_en: "Tf = (2×80 + 3×20)/(2+3) = (160+60)/5 = 220/5 = 44 °C<br>Check: 2 × s × (80 − Tf) = 3 × s × (Tf − 20) → 160 − 2Tf = 3Tf − 60 → 220 = 5Tf"
+  },
+  {
+    q_hi: "Q16. 70°C पर 1 किलो गर्म पानी को 20°C पर 2 किलो ठंडे पानी में मिलाया जाता है। यह मानते हुए कि कोई ऊष्मा हानि नहीं है और पानी की विशिष्ट ऊष्मीय क्षमता 4,200 J/kg°C है, मिश्रण का अंतिम तापमान क्या है?",
+    q_en: "Q16. 1 kg of hot water at 70°C is mixed with 2 kg of cold water at 20°C. Assuming there is no heat loss and the specific heat capacity of water is 4,200 J/kg°C, what is the final temperature of the mixture?",
+    tag: "",
+    type_tag: "Type VI (Mixing of Liquids)",
+    o_hi: [
+      "(a) 45 °C",
+      "(b) 53.33 °C",
+      "(c) 36.67 °C",
+      "(d) 30 °C"
+    ],
+    o_en: [
+      "(a) 45 °C",
+      "(b) 53.33 °C",
+      "(c) 36.67 °C",
+      "(d) 30 °C"
+    ],
+    a: 2,
+    e_hi: "Tf = [1×70 + 2×20]/3 = (70+40)/3 = 110/3 °C",
+    e_en: "Tf = [1×70 + 2×20]/3 = (70+40)/3 = 110/3 °C"
+  },
+  {
+    q_hi: "Q17. 3 kg बर्फ −10°C तापमान पर है। इसे 2 kg पानी (जो 30°C पर है) के साथ एक ऊष्मारोधी पात्र में मिला दिया जाता है। मिश्रण का अंतिम तापमान ज्ञात कीजिए।<br>बर्फ की विशिष्ट ऊष्मा = 2100 J/kg°C<br>पानी की विशिष्ट ऊष्मा = 4200 J/kg°C<br>बर्फ की गलन ऊष्मा = 3.36 × 10⁵ J/kg",
+    q_en: "Q17. 3 kg of ice is at a temperature of −10°C. It is mixed with 2 kg of water (at 30°C) in an insulated container. Find the final temperature of the mixture.<br>Specific heat of ice = 2100 J/kg°C<br>Specific heat of water = 4200 J/kg°C<br>Latent heat of fusion of ice = 3.36 × 10⁵ J/kg",
+    tag: "",
+    type_tag: "Type VI (Mixing of Liquids)",
+    o_hi: [
+      "(a) 0 °C",
+      "(b) −5 °C",
+      "(c) 5 °C",
+      "(d) 12 °C"
+    ],
+    o_en: [
+      "(a) 0 °C",
+      "(b) −5 °C",
+      "(c) 5 °C",
+      "(d) 12 °C"
+    ],
+    a: 0,
+    e_hi: "चरण 1 — पानी (30 °C → 0 °C) द्वारा दी गई ऊष्मा = 2 × 4200 × 30 = 252000 J (252 kJ)<br>चरण 2 — बर्फ को −10 °C से 0 °C तक लाने की ऊष्मा = 3 × 2100 × 10 = 63000 J (63 kJ)<br>चरण 3 — बर्फ पिघलाने के लिए बची ऊष्मा = 252000 − 63000 = 189000 J<br>चरण 4 — पूरी 3 kg बर्फ पिघलाने हेतु आवश्यक ऊष्मा = 3 × 3.36 × 10⁵ = 1008000 J (1008 kJ)<br>189000 J < 1008000 J, इसलिए पूरी बर्फ नहीं पिघलेगी; बर्फ और पानी साथ रहेंगे → अंतिम तापमान 0 °C",
+    e_en: "Step 1: heat given by water (30 °C → 0 °C) = 2 × 4200 × 30 = 252000 J (252 kJ)<br>Step 2: heat to bring ice from −10 °C to 0 °C = 3 × 2100 × 10 = 63000 J (63 kJ)<br>Step 3: heat left for melting ice = 252000 − 63000 = 189000 J<br>Step 4: heat needed to melt all 3 kg of ice = 3 × 3.36 × 10⁵ = 1008000 J (1008 kJ)<br>189000 J < 1008000 J, so all the ice will not melt; ice and water will remain together → final temperature 0 °C"
+  },
+  {
+    q_hi: "Q18. 5 kg बर्फ -40 डिग्री सेल्सियस पर है और 1 kg पानी 10 डिग्री सेल्सियस पर है। इन्हें एक ऊष्मारोधी पात्र में मिला दिया जाता है। मिश्रण का अंतिम तापमान ज्ञात कीजिए।<br>बर्फ की विशिष्ट ऊष्मा = 2100 J/kg°C<br>पानी की विशिष्ट ऊष्मा = 4200 J/kg°C<br>बर्फ की गलन ऊष्मा = 3.36 × 10⁵ J/kg",
+    q_en: "Q18. 5 kg of ice is at -40 degrees Celsius and 1 kg of water is at 10 degrees Celsius. They are mixed in an insulated container. Find the final temperature of the mixture.<br>Specific heat of ice = 2100 J/kg°C<br>Specific heat of water = 4200 J/kg°C<br>Latent heat of fusion of ice = 3.36 × 10⁵ J/kg",
+    tag: "",
+    type_tag: "Type VI (Mixing of Liquids)",
+    o_hi: [
+      "(a) −4 °C",
+      "(b) −3.33 °C",
+      "(c) 0 °C",
+      "(d) −10 °C"
+    ],
+    o_en: [
+      "(a) −4 °C",
+      "(b) −3.33 °C",
+      "(c) 0 °C",
+      "(d) −10 °C"
+    ],
+    a: 1,
+    e_hi: "चरण 1 — पानी 10 °C से 0 °C तक: Q₁ = 1 × 4200 × 10 = 42000 J<br>चरण 2 — पूरा पानी जमने पर मुक्त गुप्त ऊष्मा: Q₂ = 1 × 3.36 × 10⁵ = 336000 J<br>चरण 3 — कुल ऊष्मा = 378000 J<br>चरण 4 — 5 kg बर्फ को −40 °C से 0 °C तक लाने के लिए = 5 × 2100 × 40 = 420000 J। क्योंकि 378 kJ < 420 kJ, सारा पानी जम जाएगा और T, 0 °C से कम होगा।<br>चरण 5 — पानी से बनी 1 kg बर्फ भी 0 °C से T तक ठंडी होगी: 5 × 2100 × (T + 40) = 378000 + 1 × 2100 × (0 − T) → 12600 T = −42000 → T = −10/3 ≈ −3.33 °C",
+    e_en: "Step 1: water from 10 °C to 0 °C: Q₁ = 1 × 4200 × 10 = 42000 J<br>Step 2: latent heat released when all the water freezes: Q₂ = 1 × 3.36 × 10⁵ = 336000 J<br>Step 3: total = 378000 J<br>Step 4: heat needed to bring 5 kg ice from −40 °C to 0 °C = 5 × 2100 × 40 = 420000 J. Since 378 kJ < 420 kJ, all the water freezes and T is below 0 °C.<br>Step 5: the 1 kg of newly formed ice also cools from 0 °C to T: 5 × 2100 × (T + 40) = 378000 + 1 × 2100 × (0 − T) → 12600 T = −42000 → T = −10/3 ≈ −3.33 °C"
+  },
+  {
+    q_hi: "Q19. 2 m लंबाई की एक स्टील की छड़ को ΔT = 50°C तक गर्म किया जाता है। यदि स्टील के लिए α = 11 × 10⁻⁶ प्रति °C हो, तो लंबाई में वृद्धि ΔL ज्ञात करें।",
+    q_en: "Q19. A steel rod of length 2 m is heated through ΔT = 50°C. If α for steel is 11 × 10⁻⁶ per °C, find the increase in length ΔL.",
+    tag: "",
+    type_tag: "Type VII (Linear Expansion)",
+    o_hi: [
+      "(a) 11 mm",
+      "(b) 0.11 mm",
+      "(c) 2.2 mm",
+      "(d) 1.1 mm"
+    ],
+    o_en: [
+      "(a) 11 mm",
+      "(b) 0.11 mm",
+      "(c) 2.2 mm",
+      "(d) 1.1 mm"
+    ],
+    a: 3,
+    e_hi: "ΔL = α L ΔT = (11 × 10⁻⁶) × 2 × 50 = 1100 × 10⁻⁶ m = 1.1 × 10⁻³ m = 1.1 mm (1 m = 10³ mm)",
+    e_en: "ΔL = α L ΔT = (11 × 10⁻⁶) × 2 × 50 = 1100 × 10⁻⁶ m = 1.1 × 10⁻³ m = 1.1 mm (1 m = 10³ mm)"
+  },
+  {
+    q_hi: "Q20. एक एल्युमिनियम की छड़ की लंबाई 20°C पर L = 1.5 m है। इसे 120°C तक गर्म किया जाता है। यदि एल्युमिनियम के लिए α = 23 × 10⁻⁶ प्रति °C हो, तो लंबाई में वृद्धि ज्ञात करें।",
+    q_en: "Q20. The length of an aluminium rod at 20°C is L = 1.5 m. It is heated to 120°C. If α for aluminium is 23 × 10⁻⁶ per °C, find the increase in length.",
+    tag: "",
+    type_tag: "Type VII (Linear Expansion)",
+    o_hi: [
+      "(a) 4.14 mm",
+      "(b) 0.69 mm",
+      "(c) 3.45 mm",
+      "(d) 34.5 mm"
+    ],
+    o_en: [
+      "(a) 4.14 mm",
+      "(b) 0.69 mm",
+      "(c) 3.45 mm",
+      "(d) 34.5 mm"
+    ],
+    a: 2,
+    e_hi: "ΔT = 120 − 20 = 100 °C; ΔL = (23 × 10⁻⁶) × 1.5 × 100 = 3450 × 10⁻⁶ m = 3.45 × 10⁻³ m = 3.45 mm",
+    e_en: "ΔT = 120 − 20 = 100 °C; ΔL = (23 × 10⁻⁶) × 1.5 × 100 = 3450 × 10⁻⁶ m = 3.45 × 10⁻³ m = 3.45 mm"
+  },
+  {
+    q_hi: "Q21. एक तांबे की प्लेट का क्षेत्रफल A = 0.5 m² है। इसे ΔT = 40°C तक गर्म किया जाता है। यदि तांबे के लिए β = 34 × 10⁻⁶ प्रति °C हो, तो क्षेत्रफल में वृद्धि ΔA ज्ञात करें।",
+    q_en: "Q21. The area of a copper plate is A = 0.5 m². It is heated through ΔT = 40°C. If β for copper is 34 × 10⁻⁶ per °C, find the increase in area ΔA.",
+    tag: "",
+    type_tag: "Type VIII (Area Expansion)",
+    o_hi: [
+      "(a) 3.4 × 10⁻⁴ m²",
+      "(b) 6.8 × 10⁻⁴ m²",
+      "(c) 1.36 × 10⁻³ m²",
+      "(d) 6.8 × 10⁻³ m²"
+    ],
+    o_en: [
+      "(a) 3.4 × 10⁻⁴ m²",
+      "(b) 6.8 × 10⁻⁴ m²",
+      "(c) 1.36 × 10⁻³ m²",
+      "(d) 6.8 × 10⁻³ m²"
+    ],
+    a: 1,
+    e_hi: "ΔA = β A ΔT = (34 × 10⁻⁶) × 0.5 × 40 = 680 × 10⁻⁶ m² = 6.8 × 10⁻⁴ m²",
+    e_en: "ΔA = β A ΔT = (34 × 10⁻⁶) × 0.5 × 40 = 680 × 10⁻⁶ m² = 6.8 × 10⁻⁴ m²"
+  },
+  {
+    q_hi: "Q22. 0.5 वर्ग मीटर क्षेत्रफल वाली एक धातु की प्लेट को 80°C तक गर्म किया जाता है। यदि क्षेत्रफल में वृद्धि 0.0008 वर्ग मीटर है, तो β का मान क्या होगा?",
+    q_en: "Q22. A metal plate of area 0.5 square metre is heated through 80°C. If the increase in area is 0.0008 square metre, what is the value of β?",
+    tag: "",
+    type_tag: "Type VIII (Area Expansion)",
+    o_hi: [
+      "(a) 10 × 10⁻⁶ °C⁻¹",
+      "(b) 20 × 10⁻⁶ °C⁻¹",
+      "(c) 25 × 10⁻⁶ °C⁻¹",
+      "(d) 40 × 10⁻⁶ °C⁻¹"
+    ],
+    o_en: [
+      "(a) 10 × 10⁻⁶ °C⁻¹",
+      "(b) 20 × 10⁻⁶ °C⁻¹",
+      "(c) 25 × 10⁻⁶ °C⁻¹",
+      "(d) 40 × 10⁻⁶ °C⁻¹"
+    ],
+    a: 1,
+    e_hi: "β = ΔA/(A ΔT) = 0.0008/(0.5 × 80) = 2 × 10⁻⁵ = 20 × 10⁻⁶ °C⁻¹",
+    e_en: "β = ΔA/(A ΔT) = 0.0008/(0.5 × 80) = 2 × 10⁻⁵ = 20 × 10⁻⁶ °C⁻¹"
+  },
+  {
+    q_hi: "Q23. एक पात्र का आयतन 4 m³ है। यदि γ = 15 × 10⁻⁶ °C⁻¹ और तापमान 50°C घटाया जाए, तो आयतन में परिवर्तन कितना होगा?",
+    q_en: "Q23. The volume of a container is 4 m³. If γ = 15 × 10⁻⁶ °C⁻¹ and the temperature is decreased by 50°C, what will be the change in volume?",
+    tag: "",
+    type_tag: "Type IX (Volume Expansion)",
+    o_hi: [
+      "(a) +0.0030 m³",
+      "(b) −0.0030 m³",
+      "(c) −0.00075 m³",
+      "(d) +0.00075 m³"
+    ],
+    o_en: [
+      "(a) +0.0030 m³",
+      "(b) −0.0030 m³",
+      "(c) −0.00075 m³",
+      "(d) +0.00075 m³"
+    ],
+    a: 1,
+    e_hi: "ΔV = V γ ΔT = 4 × 15 × 10⁻⁶ × (−50) = −3000 × 10⁻⁶ = −0.003 m³",
+    e_en: "ΔV = V γ ΔT = 4 × 15 × 10⁻⁶ × (−50) = −3000 × 10⁻⁶ = −0.003 m³"
+  },
+  {
+    q_hi: "Q24. प्रायः द्रवों में ऊष्मा अंतरण का प्रक्रम क्या है?",
+    q_en: "Q24. What is usually the mode of heat transfer in liquids?",
+    tag: "RRB Tech CBT 2, 02 May 2025 Shift-2 (Fitter)",
+    type_tag: "Type X (Heat Conduction)",
+    o_hi: [
+      "(a) केवल चालन",
+      "(b) चालन और विकिरण दोनों",
+      "(c) केवल विकिरण",
+      "(d) संवहन"
+    ],
+    o_en: [
+      "(a) Conduction only",
+      "(b) Both conduction and radiation",
+      "(c) Radiation only",
+      "(d) Convection"
+    ],
+    a: 3,
+    e_hi: "",
+    e_en: ""
+  },
+  {
+    q_hi: "Q25. गर्म बर्तन से ऊष्मा ह्रास के लिए मुख्य रूप से निम्नलिखित में से कौन-सा प्रक्रम उत्तरदायी है?",
+    q_en: "Q25. Which of the following processes is mainly responsible for the loss of heat from a hot vessel?",
+    tag: "RRB Tech CBT 2, 02 May 2025 Shift-2 (Fitter)",
+    type_tag: "Type X (Heat Conduction)",
+    o_hi: [
+      "(a) चालन",
+      "(b) विकिरण",
+      "(c) अवशोषण",
+      "(d) संवहन"
+    ],
+    o_en: [
+      "(a) Conduction",
+      "(b) Radiation",
+      "(c) Absorption",
+      "(d) Convection"
+    ],
+    a: 1,
+    e_hi: "",
+    e_en: ""
+  },
+  {
+    q_hi: "Q26. एक तांबे के चम्मच को गर्म जल में डुबोया जाता है। इसके दूसरे सिरे पर क्या प्रभाव पड़ता है?",
+    q_en: "Q26. A copper spoon is dipped in hot water. What is the effect on its other end?",
+    tag: "RRB ALP CBT 2, 02 May 2025 Shift-1 (Electrician)",
+    type_tag: "Type X (Heat Conduction)",
+    o_hi: [
+      "(a) यह चालन द्वारा गर्म हो जाता है।",
+      "(b) यह संवहन द्वारा ठंडा हो जाता है।",
+      "(c) यह चालन द्वारा ठंडा हो जाता है।",
+      "(d) यह संवहन द्वारा गर्म हो जाता है।"
+    ],
+    o_en: [
+      "(a) It becomes hot by conduction.",
+      "(b) It becomes cold by convection.",
+      "(c) It becomes cold by conduction.",
+      "(d) It becomes hot by convection."
+    ],
+    a: 0,
+    e_hi: "",
+    e_en: ""
+  },
+  {
+    q_hi: "Q27. निम्नलिखित में से कौन-सा कथन गलत है?",
+    q_en: "Q27. Which of the following statements is incorrect?",
+    tag: "RRB 06 May 2025 Shift-2 (Electrician)",
+    type_tag: "Type X (Heat Conduction)",
+    o_hi: [
+      "(a) ठोसों में, ऊष्मा हस्तांतरण सामान्यतः चालन के माध्यम से होता है।",
+      "(b) चालन, गर्म निकाय से ठंडे निकाय में ऊष्मा हस्तांतरण का प्रक्रम है।",
+      "(c) चालन, ऊष्मा अंतरण का वह प्रक्रम है जिसमें ऊष्मा अंतरण के लिए किसी माध्यम की आवश्यकता नहीं होती है।",
+      "(d) गर्म रेत पर पैरों का जलना चालन द्वारा ऊष्मा हस्तांतरण का उदाहरण है।"
+    ],
+    o_en: [
+      "(a) In solids, heat transfer generally takes place through conduction.",
+      "(b) Conduction is the process of heat transfer from a hot body to a cold body.",
+      "(c) Conduction is the process of heat transfer in which no medium is required for the transfer of heat.",
+      "(d) The burning of feet on hot sand is an example of heat transfer by conduction."
+    ],
+    a: 2,
+    e_hi: "",
+    e_en: ""
+  },
+  {
+    q_hi: "Q28. निम्नलिखित में से कौन कुचालक नहीं है?",
+    q_en: "Q28. Which of the following is not an insulator?",
+    tag: "RRB Tech CBT 2, 02 May 2025 Shift-2 (Fitter)",
+    type_tag: "Type XI (Conductors, Insulators and Thermal Conductivity)",
+    o_hi: [
+      "(a) चाँदी",
+      "(b) ऊन",
+      "(c) रबर",
+      "(d) प्लास्टिक"
+    ],
+    o_en: [
+      "(a) Silver",
+      "(b) Wool",
+      "(c) Rubber",
+      "(d) Plastic"
+    ],
+    a: 0,
+    e_hi: "",
+    e_en: ""
+  },
+  {
+    q_hi: "Q29. खाना पकाने के बर्तन की बॉडी धातु और हैंडल प्लास्टिक के होते हैं क्योंकि ____",
+    q_en: "Q29. The body of a cooking utensil is made of metal and its handle of plastic because ____",
+    tag: "RRB Tech CBT 2, 02 May 2025 Shift-2 (Fitter)",
+    type_tag: "Type XI (Conductors, Insulators and Thermal Conductivity)",
+    o_hi: [
+      "(a) धातु और प्लास्टिक दोनों ऊष्मा के सुचालक होते हैं।",
+      "(b) धातु कुचालक होती है और प्लास्टिक ऊष्मा का सुचालक होता है।",
+      "(c) धातु और प्लास्टिक दोनों कुचालक होते हैं।",
+      "(d) धातु ऊष्मा का सुचालक होता है और प्लास्टिक कुचालक होता है।"
+    ],
+    o_en: [
+      "(a) Both metal and plastic are good conductors of heat.",
+      "(b) Metal is a bad conductor and plastic is a good conductor of heat.",
+      "(c) Both metal and plastic are bad conductors.",
+      "(d) Metal is a good conductor of heat and plastic is a bad conductor."
+    ],
+    a: 3,
+    e_hi: "",
+    e_en: ""
+  },
+  {
+    q_hi: "Q30. निम्नलिखित में से कौन-सा कथन सत्य है?",
+    q_en: "Q30. Which of the following statements is true?",
+    tag: "RRB ALP CBT 2, 02 May 2025 Shift-1 (Electrician)",
+    type_tag: "Type XI (Conductors, Insulators and Thermal Conductivity)",
+    o_hi: [
+      "(a) रसोईघर में, ऐलुमिनियम के बर्तनों का उपयोग किया जाता है क्योंकि ऐलुमिनियम ऊष्मा का सुचालक है।",
+      "(b) लकड़ी ऊष्मा की सुचालक है।",
+      "(c) प्लास्टिक ऊष्मा का सुचालक है।",
+      "(d) कुचालक और चालक दोनों ऊष्मा को अपने से आसानी से गुजरने देते हैं।"
+    ],
+    o_en: [
+      "(a) In the kitchen, aluminium utensils are used because aluminium is a good conductor of heat.",
+      "(b) Wood is a good conductor of heat.",
+      "(c) Plastic is a good conductor of heat.",
+      "(d) Both insulators and conductors allow heat to pass through them easily."
+    ],
+    a: 0,
+    e_hi: "",
+    e_en: ""
+  },
+  {
+    q_hi: "Q31. आदित्य सर्दियों में खुद को गर्म रखने के लिए एक मोटे कंबल के स्थान पर दो पतले कंबलों का उपयोग कर रहा है क्योंकि ____",
+    q_en: "Q31. Aditya is using two thin blankets instead of one thick blanket to keep himself warm in winter because ____",
+    tag: "RRB 06 May 2025 Shift-1 (Electrician)",
+    type_tag: "Type XI (Conductors, Insulators and Thermal Conductivity)",
+    o_hi: [
+      "(a) दो कंबलों के बीच घर्षण से ऊष्मा उत्पन्न होती है।",
+      "(b) परिवेश की तुलना में कंबलों का तापमान अधिक होता है।",
+      "(c) कंबलों के बीच ग्राहित वायु ऊष्मा की बुरा चालक होती है।",
+      "(d) एक मोटे कंबल की तुलना में दो कंबल सस्ते हैं।"
+    ],
+    o_en: [
+      "(a) Heat is produced by friction between the two blankets.",
+      "(b) The temperature of the blankets is higher than that of the surroundings.",
+      "(c) The air trapped between the blankets is a bad conductor of heat.",
+      "(d) Two blankets are cheaper than one thick blanket."
+    ],
+    a: 2,
+    e_hi: "",
+    e_en: ""
+  },
+  {
+    q_hi: "Q32. __________ ऊष्मीय चालकता की इकाई है।",
+    q_en: "Q32. __________ is the unit of thermal conductivity.",
+    tag: "RRB ALP CBT-2 22/01/2019",
+    type_tag: "Type XI (Conductors, Insulators and Thermal Conductivity)",
+    o_hi: [
+      "(a) J.s⁻¹.K",
+      "(b) J.s.K",
+      "(c) J.s⁻¹.m⁻¹.K⁻¹",
+      "(d) J⁻¹.m⁻¹.K⁻¹"
+    ],
+    o_en: [
+      "(a) J.s⁻¹.K",
+      "(b) J.s.K",
+      "(c) J.s⁻¹.m⁻¹.K⁻¹",
+      "(d) J⁻¹.m⁻¹.K⁻¹"
+    ],
+    a: 2,
+    e_hi: "k का मात्रक W/(m·K) = (J/s)/(m·K) = J s⁻¹ m⁻¹ K⁻¹",
+    e_en: "Unit of k is W/(m·K) = (J/s)/(m·K) = J s⁻¹ m⁻¹ K⁻¹"
+  },
+  {
+    q_hi: "Q33. निम्नलिखित में से कौन-सा/से कथन सत्य है/हैं?<br>कथन 1: ऊष्मा चालक ऊष्मा को आसानी से अपने से गुजरने देते हैं।<br>कथन 2: सभी प्लास्टिक ऊष्मा के सुचालक होते हैं।",
+    q_en: "Q33. Which of the following statements is/are true?<br>Statement 1: Heat conductors allow heat to pass through them easily.<br>Statement 2: All plastics are good conductors of heat.",
+    tag: "RRB ALP CBT 2, 02 May 2025 Shift-1 (Electrician)",
+    type_tag: "Type XI (Conductors, Insulators and Thermal Conductivity)",
+    o_hi: [
+      "(a) केवल कथन 1",
+      "(b) कथन 1 और कथन 2 दोनों",
+      "(c) केवल कथन 2",
+      "(d) न तो कथन 1 और न ही कथन 2"
+    ],
+    o_en: [
+      "(a) Only Statement 1",
+      "(b) Both Statement 1 and Statement 2",
+      "(c) Only Statement 2",
+      "(d) Neither Statement 1 nor Statement 2"
+    ],
+    a: 0,
+    e_hi: "",
+    e_en: ""
+  },
+  {
+    q_hi: "Q34. एक दीवार की मोटाई 0.5 मीटर है और इसका क्षेत्रफल 5 m² है। दीवार पदार्थ की ऊष्मीय चालकता 0.8 W/mK है। यदि दीवार के सिरों पर तापमान अंतर 30°C है, तो ऊष्मा स्थानांतरण की दर क्या होगी?",
+    q_en: "Q34. The thickness of a wall is 0.5 metre and its area is 5 m². The thermal conductivity of the wall material is 0.8 W/mK. If the temperature difference across the ends of the wall is 30°C, what will be the rate of heat transfer?",
+    tag: "",
+    type_tag: "Type XI (Conductors, Insulators and Thermal Conductivity)",
+    o_hi: [
+      "(a) 240 W",
+      "(b) 300 W",
+      "(c) 400 W",
+      "(d) 480 W"
+    ],
+    o_en: [
+      "(a) 240 W",
+      "(b) 300 W",
+      "(c) 400 W",
+      "(d) 480 W"
+    ],
+    a: 0,
+    e_hi: "Q/t = k A ΔT / L = (0.8 × 5 × 30)/0.5 = 240 W",
+    e_en: "Q/t = k A ΔT / L = (0.8 × 5 × 30)/0.5 = 240 W"
+  },
+  {
+    q_hi: "Q35. 24 सेमी की मोटाई वाली एक ईंट की दीवार की आंतरिक सतह का तापमान 25°C और बाहरी सतह का तापमान 5°C है। दीवार के प्रति वर्ग मीटर के माध्यम से ऊष्मा के निष्कासन की दर क्या है (ऊष्मीय चालकता = 0.15 J/(s-m·K)) है:",
+    q_en: "Q35. The temperature of the inner surface of a brick wall of thickness 24 cm is 25°C and that of the outer surface is 5°C. The rate of heat removal through per square metre of the wall (thermal conductivity = 0.15 J/(s-m·K)) is:",
+    tag: "RRB ALP CBT-2 23/01/2019",
+    type_tag: "Type XI (Conductors, Insulators and Thermal Conductivity)",
+    o_hi: [
+      "(a) 12.5 J/s",
+      "(b) 18.2 J/s",
+      "(c) 20.0 J/s",
+      "(d) 23.0 J/s"
+    ],
+    o_en: [
+      "(a) 12.5 J/s",
+      "(b) 18.2 J/s",
+      "(c) 20.0 J/s",
+      "(d) 23.0 J/s"
+    ],
+    a: 0,
+    e_hi: "L = 0.24 m, A = 1 m²; Q/t = (20 × 0.15 × 1)/0.24 = 12.5 J/s",
+    e_en: "L = 0.24 m, A = 1 m²; Q/t = (20 × 0.15 × 1)/0.24 = 12.5 J/s"
+  },
+  {
+    q_hi: "Q36. 50.2 W/(m-K) की ऊष्मीय चालकता वाली स्टील की छड़ का क्षेत्रफल 0.02 वर्ग मीटर और लंबाई 15 सेमी है। यदि छड़ के दोनों सिरों पर 300°C का तापमान अंतर है, तो छड़ के माध्यम से ऊष्मा प्रवाह की दर है:",
+    q_en: "Q36. A steel rod of thermal conductivity 50.2 W/(m-K) has an area of 0.02 square metre and a length of 15 cm. If there is a temperature difference of 300°C between the two ends of the rod, the rate of heat flow through the rod is:",
+    tag: "RRB ALP CBT-2 23/01/2019",
+    type_tag: "Type XI (Conductors, Insulators and Thermal Conductivity)",
+    o_hi: [
+      "(a) 1.0 kJ/s",
+      "(b) 2.0 kJ/s",
+      "(c) 3.0 kJ/s",
+      "(d) 4.0 kJ/s"
+    ],
+    o_en: [
+      "(a) 1.0 kJ/s",
+      "(b) 2.0 kJ/s",
+      "(c) 3.0 kJ/s",
+      "(d) 4.0 kJ/s"
+    ],
+    a: 1,
+    e_hi: "Q/t = (300 × 50.2 × 0.02)/0.15 = 2008 J/s ≈ 2.0 kJ/s",
+    e_en: "Q/t = (300 × 50.2 × 0.02)/0.15 = 2008 J/s ≈ 2.0 kJ/s"
+  },
+  {
+    q_hi: "Q37. 1 मीटर लंबाई और 0.01 वर्ग मीटर अनुप्रस्थ काट क्षेत्रफल वाली एक धातु की छड़ का एक सिरा 100°C और दूसरा सिरा 20°C पर है। पदार्थ की ऊष्मीय चालकता 200 W/mK है। छड़ के माध्यम से ऊष्मा स्थानांतरण दर की गणना करें।",
+    q_en: "Q37. One end of a metal rod of length 1 metre and cross-sectional area 0.01 square metre is at 100°C and the other end is at 20°C. The thermal conductivity of the material is 200 W/mK. Calculate the rate of heat transfer through the rod.",
+    tag: "",
+    type_tag: "Type XI (Conductors, Insulators and Thermal Conductivity)",
+    o_hi: [
+      "(a) 160 W",
+      "(b) 1200 W",
+      "(c) 800 W",
+      "(d) 400 W"
+    ],
+    o_en: [
+      "(a) 160 W",
+      "(b) 1200 W",
+      "(c) 800 W",
+      "(d) 400 W"
+    ],
+    a: 0,
+    e_hi: "Q/t = ΔT × k × A / L = (80 × 200 × 0.01)/1 = 160 W",
+    e_en: "Q/t = ΔT × k × A / L = (80 × 200 × 0.01)/1 = 160 W"
+  },
+  {
+    q_hi: "Q38. 2 m² क्षेत्रफल वाली एक धातु की प्लेट को 25°C वाली वायु में रखा गया है। प्लेट का सतही तापमान 75°C है। यदि ऊष्मा स्थानांतरण गुणांक (h) = 10 W/m²K है, तो ऊष्मा हानि की दर (Q) की गणना करें।",
+    q_en: "Q38. A metal plate of area 2 m² is placed in air at 25°C. The surface temperature of the plate is 75°C. If the heat transfer coefficient (h) = 10 W/m²K, calculate the rate of heat loss (Q).",
+    tag: "",
+    type_tag: "Type XII (Newton's Law of Cooling)",
+    o_hi: [
+      "(a) 1000 W",
+      "(b) 500 W",
+      "(c) 750 W",
+      "(d) 1500 W"
+    ],
+    o_en: [
+      "(a) 1000 W",
+      "(b) 500 W",
+      "(c) 750 W",
+      "(d) 1500 W"
+    ],
+    a: 0,
+    e_hi: "Q/t = h A ΔT = 10 × 2 × (75 − 25) = 1000 W",
+    e_en: "Q/t = h A ΔT = 10 × 2 × (75 − 25) = 1000 W"
+  },
+  {
+    q_hi: "Q39. एक ब्लैकबॉडी का सतही तापमान 500 K है। स्टीफन-बोल्ट्ज़मैन नियम का उपयोग करके प्रति इकाई क्षेत्र में विकिरणित शक्ति की गणना करें। स्टीफन-बोल्ट्ज़मैन स्थिरांक (σ) 5.67 × 10⁻⁸ W/m²K⁴ है।",
+    q_en: "Q39. The surface temperature of a blackbody is 500 K. Using the Stefan-Boltzmann law, calculate the power radiated per unit area. The Stefan-Boltzmann constant (σ) is 5.67 × 10⁻⁸ W/m²K⁴.",
+    tag: "",
+    type_tag: "Type XIII (Stefan-Boltzmann Law)",
+    o_hi: [
+      "(a) 7.5 × 10² W/m²",
+      "(b) 1.42 × 10⁴ W/m²",
+      "(c) 5.67 × 10³ W/m²",
+      "(d) 3.54 × 10³ W/m²"
+    ],
+    o_en: [
+      "(a) 7.5 × 10² W/m²",
+      "(b) 1.42 × 10⁴ W/m²",
+      "(c) 5.67 × 10³ W/m²",
+      "(d) 3.54 × 10³ W/m²"
+    ],
+    a: 3,
+    e_hi: "E = σT⁴ = 5.67 × 10⁻⁸ × (500)⁴ ≈ 3.54 × 10³ W/m²<br>यदि पूछा जाए कि 4 m² क्षेत्र से कुल कितनी शक्ति निकलेगी: 4 × 3.54 × 10³ ≈ 1.42 × 10⁴ W",
+    e_en: "E = σT⁴ = 5.67 × 10⁻⁸ × (500)⁴ ≈ 3.54 × 10³ W/m²<br>If the total power from a 4 m² area is asked: 4 × 3.54 × 10³ ≈ 1.42 × 10⁴ W"
+  }
+];
